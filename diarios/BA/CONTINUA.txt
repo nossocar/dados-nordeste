@@ -1,0 +1,1 @@
+Desde 27/12/2026, o diário da Bahia continua em https://github.com/nossocar/dados-bahia/tree/main/diarios/BA, a partir da mesma linha. Os arquivos desta pasta ficam como estavam.
